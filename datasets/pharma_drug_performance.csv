@@ -1,0 +1,501 @@
+drug_name,company,therapy_area,mechanism_of_action,region,channel,quarter,year,revenue_millions,total_prescriptions,new_prescriptions,market_share_pct,adverse_event_rate_per_1000,patient_adherence_pct,commercial_payer_pct,launch_year
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,Japan,Hospital,2022Q1,2022,76.55,52357,14792,27.3,17.5,58.4,13.4,2012
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,China,Hospital,2023Q3,2023,70.08,66588,12298,16.1,10.5,55.4,30.6,2017
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Hospital,2024Q3,2024,141.61,115666,23826,12.7,73.8,78.4,56.3,2019
+Revlimid,BMS,Oncology,Immunomodulator,US,Retail Pharmacy,2023Q3,2023,48.52,12977,2150,5.8,36.2,61.1,50.6,2005
+Revlimid,BMS,Oncology,Immunomodulator,China,Hospital,2024Q4,2024,15.19,7743,2472,6.7,9.9,84.2,10.7,2005
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,China,Hospital,2024Q2,2024,92.65,70661,11065,22.3,5.3,75.3,25.9,2017
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,Rest of World,Specialty Pharmacy,2025Q3,2025,27.25,12297,4408,4.2,,69.8,13.3,2019
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,US,Specialty Pharmacy,2021Q4,2021,325.64,361228,117323,29.5,42.9,60.6,58.5,2012
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Hospital,2025Q1,2025,216.24,76464,28144,5.5,14.6,,43.9,2021
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,China,Retail Pharmacy,2025Q2,2025,33.96,14702,6192,15.5,37.2,,37.5,2021
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,Rest of World,Mail Order,2024Q4,2024,34.82,22656,7574,28.8,6.9,78.2,17.2,2017
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,Japan,Retail Pharmacy,2023Q1,2023,62.15,21325,8998,6.6,38.0,74.8,37.2,2015
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Hospital,2020Q3,2020,107.4,79889,33102,10.0,39.1,62.7,63.0,2019
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,Rest of World,Hospital,2020Q2,2020,27.82,10597,1827,15.2,,80.6,34.6,2015
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Hospital,2024Q3,2024,74.84,31644,13378,14.0,10.1,,39.8,2021
+Entresto,Novartis,Cardiovascular,ARNI,China,Hospital,2024Q2,2024,93.8,67762,11429,11.2,28.5,81.1,11.1,2015
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,Japan,Hospital,2020Q3,2020,24.53,32622,8163,11.7,56.3,,28.1,2019
+Opdivo,BMS,Oncology,PD-1 Inhibitor,EU,Specialty Pharmacy,2021Q3,2021,153.08,57537,13548,34.8,5.1,58.3,38.5,2014
+Revlimid,BMS,Oncology,Immunomodulator,EU,Specialty Pharmacy,2022Q3,2022,74.16,47492,15752,6.7,114.1,77.7,24.1,2005
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Hospital,2022Q1,2022,176.45,76179,32593,20.0,20.8,75.4,30.2,2014
+Revlimid,BMS,Oncology,Immunomodulator,EU,Retail Pharmacy,2024Q4,2024,35.92,12717,5675,10.4,26.7,79.7,13.5,2005
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,China,Specialty Pharmacy,2021Q2,2021,99.65,85598,33913,31.7,7.1,85.0,20.4,2012
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Specialty Pharmacy,2025Q1,2025,278.04,217527,55349,19.0,19.8,73.2,30.4,2017
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Retail Pharmacy,2022Q1,2022,230.33,208284,63579,30.1,90.3,74.3,35.0,2017
+Opdivo,BMS,Oncology,PD-1 Inhibitor,EU,Hospital,2022Q1,2022,99.06,37596,7830,34.7,9.6,78.8,34.9,2014
+Entresto,Novartis,Cardiovascular,ARNI,Rest of World,Hospital,2022Q4,2022,35.88,28829,10616,13.3,24.4,62.1,21.7,2015
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,US,Hospital,2021Q4,2021,155.24,50880,10379,3.5,20.0,57.2,63.8,2013
+Entresto,Novartis,Cardiovascular,ARNI,China,Retail Pharmacy,2024Q1,2024,89.75,75645,21430,12.2,10.3,70.1,29.8,2015
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,China,Specialty Pharmacy,2022Q2,2022,60.77,47246,9092,30.2,49.5,51.1,28.3,2017
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Hospital,2021Q4,2021,126.99,133128,37986,17.2,8.0,65.1,49.8,2019
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,EU,Mail Order,2020Q4,2020,126.85,62704,15981,23.3,27.2,82.5,11.3,2012
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,Japan,Specialty Pharmacy,2021Q4,2021,48.39,26554,8819,8.0,21.8,70.1,17.6,2019
+Keytruda,Merck,Oncology,PD-1 Inhibitor,Japan,Mail Order,2020Q2,2020,52.77,21084,6855,15.1,6.8,75.8,37.5,2014
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Specialty Pharmacy,2023Q1,2023,150.6,61008,27115,9.3,61.1,,47.9,2021
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,EU,Specialty Pharmacy,2022Q1,2022,104.63,75784,20592,13.9,11.4,74.2,26.8,2019
+Revlimid,BMS,Oncology,Immunomodulator,US,Retail Pharmacy,2021Q1,2021,188.36,54000,14669,13.8,40.0,61.8,51.7,2005
+Keytruda,Merck,Oncology,PD-1 Inhibitor,China,Retail Pharmacy,2023Q1,2023,32.74,13602,3951,27.6,5.5,58.5,23.4,2014
+Opdivo,BMS,Oncology,PD-1 Inhibitor,China,Hospital,2020Q4,2020,16.34,8501,3771,28.0,12.5,50.3,38.8,2014
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,Rest of World,Specialty Pharmacy,2021Q3,2021,12.64,6882,1505,12.7,18.0,,25.2,2021
+Keytruda,Merck,Oncology,PD-1 Inhibitor,Rest of World,Specialty Pharmacy,2021Q3,2021,56.18,19992,8868,18.9,7.8,77.7,10.9,2014
+Entresto,Novartis,Cardiovascular,ARNI,Rest of World,Mail Order,2020Q3,2020,38.78,51737,16758,6.5,14.7,64.1,11.8,2015
+Keytruda,Merck,Oncology,PD-1 Inhibitor,EU,Retail Pharmacy,2024Q2,2024,111.81,33186,6463,23.3,13.3,66.5,39.7,2014
+Keytruda,Merck,Oncology,PD-1 Inhibitor,EU,Hospital,2022Q1,2022,151.79,94104,29400,15.6,22.3,52.4,19.0,2014
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,EU,Specialty Pharmacy,2025Q2,2025,133.29,85110,30857,7.4,42.0,74.3,32.5,2017
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,EU,Retail Pharmacy,2025Q1,2025,166.3,107008,44708,12.3,25.6,61.2,28.8,2017
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,US,Retail Pharmacy,2022Q3,2022,140.67,64354,23754,10.4,31.8,48.9,64.9,2015
+Keytruda,Merck,Oncology,PD-1 Inhibitor,Japan,Specialty Pharmacy,2022Q4,2022,83.53,29520,5300,30.2,15.9,,25.2,2014
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,China,Retail Pharmacy,2021Q2,2021,18.88,7047,1311,10.0,17.1,,20.1,2021
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,Japan,Specialty Pharmacy,2020Q3,2020,47.72,52859,12851,15.5,9.6,70.2,26.0,2017
+Revlimid,BMS,Oncology,Immunomodulator,EU,Hospital,2020Q3,2020,106.91,45667,8990,17.2,86.9,98.0,26.3,2005
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,EU,Hospital,2024Q4,2024,109.38,98125,31218,6.3,12.0,72.5,29.1,2019
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Specialty Pharmacy,2021Q1,2021,125.35,111411,25127,14.1,45.5,75.7,62.6,2019
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,EU,Hospital,2022Q3,2022,98.56,45697,17669,12.8,15.3,66.2,39.5,2015
+Humira,AbbVie,Immunology,TNF Inhibitor,Japan,Specialty Pharmacy,2023Q3,2023,32.85,22559,5625,24.4,13.9,,26.2,2002
+Keytruda,Merck,Oncology,PD-1 Inhibitor,Japan,Specialty Pharmacy,2024Q3,2024,75.46,40695,14159,33.3,9.1,67.8,37.6,2014
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,US,Mail Order,2021Q2,2021,104.13,98773,22854,13.8,22.0,88.2,49.9,2017
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,US,Specialty Pharmacy,2025Q3,2025,91.99,55233,20914,6.3,9.7,62.6,39.2,2013
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,US,Specialty Pharmacy,2023Q3,2023,267.21,81539,28157,10.6,47.7,85.2,43.3,2015
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,US,Specialty Pharmacy,2025Q2,2025,180.39,235592,60042,33.1,8.7,59.5,45.7,2012
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,US,Retail Pharmacy,2024Q1,2024,212.85,91022,18499,15.0,13.7,88.9,45.0,2015
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Hospital,2023Q1,2023,95.83,34402,12947,29.7,16.5,88.7,56.5,2014
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Mail Order,2025Q3,2025,227.82,74357,23992,28.6,7.6,77.0,45.2,2014
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,Rest of World,Hospital,2024Q1,2024,34.8,11394,2905,7.5,5.0,90.5,34.5,2013
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,US,Hospital,2023Q3,2023,146.6,80766,25448,8.7,6.3,88.2,36.9,2013
+Humira,AbbVie,Immunology,TNF Inhibitor,EU,Retail Pharmacy,2022Q1,2022,73.24,49703,9622,30.5,36.4,77.1,12.0,2002
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,Japan,Specialty Pharmacy,2022Q2,2022,43.49,38786,8425,15.9,28.5,65.8,18.6,2017
+Humira,AbbVie,Immunology,TNF Inhibitor,US,Retail Pharmacy,2025Q4,2025,59.82,65371,26507,26.8,8.1,75.5,56.0,2002
+Entresto,Novartis,Cardiovascular,ARNI,EU,Hospital,2025Q3,2025,182.95,117851,45768,5.8,22.9,84.6,11.6,2015
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Retail Pharmacy,2021Q1,2021,154.18,123110,53941,28.3,20.2,76.6,32.7,2017
+Revlimid,BMS,Oncology,Immunomodulator,Rest of World,Specialty Pharmacy,2020Q2,2020,17.88,7647,1692,8.4,28.1,74.7,28.7,2005
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Hospital,2025Q2,2025,284.36,294756,50878,23.0,29.1,82.4,39.9,2017
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,US,Retail Pharmacy,2023Q3,2023,138.44,123729,24167,16.7,21.2,65.5,37.3,2012
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Specialty Pharmacy,2023Q1,2023,233.58,70315,27164,21.0,35.2,,46.9,2014
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Specialty Pharmacy,2021Q4,2021,207.68,65902,14072,32.5,37.1,93.6,51.2,2014
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,China,Retail Pharmacy,2023Q4,2023,57.38,36302,11265,4.2,45.2,72.5,32.4,2017
+Humira,AbbVie,Immunology,TNF Inhibitor,China,Hospital,2024Q2,2024,27.76,18285,5075,16.5,23.5,85.9,17.5,2002
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,US,Hospital,2023Q2,2023,197.69,103701,27689,13.7,120.0,71.5,34.4,2013
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,Japan,Specialty Pharmacy,2020Q2,2020,5.0,2432,999,9.4,34.9,,15.1,2021
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,China,Hospital,2020Q3,2020,57.67,45360,18734,23.9,54.5,54.7,12.7,2012
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,EU,Retail Pharmacy,2022Q2,2022,103.49,83323,27689,5.1,11.4,76.3,29.2,2019
+Entresto,Novartis,Cardiovascular,ARNI,EU,Mail Order,2021Q1,2021,159.06,108711,38416,4.3,14.0,74.2,24.2,2015
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,EU,Hospital,2023Q3,2023,96.04,45731,19424,11.7,64.5,,38.9,2021
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,EU,Specialty Pharmacy,2020Q3,2020,103.1,74947,15383,9.4,57.2,68.7,38.2,2017
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,China,Specialty Pharmacy,2023Q4,2023,30.53,11486,2268,7.9,75.6,,39.6,2021
+Opdivo,BMS,Oncology,PD-1 Inhibitor,EU,Retail Pharmacy,2023Q3,2023,140.38,60186,25519,26.5,31.1,88.9,33.4,2014
+Revlimid,BMS,Oncology,Immunomodulator,Rest of World,Specialty Pharmacy,2020Q3,2020,35.65,18862,3497,17.8,7.7,51.6,26.3,2005
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,EU,Hospital,2025Q2,2025,108.26,99592,43058,18.7,26.7,69.2,37.1,2012
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,EU,Hospital,2022Q3,2022,137.25,52003,14005,10.8,45.2,75.4,29.1,2013
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Retail Pharmacy,2020Q1,2020,161.57,91592,18063,11.3,72.5,71.5,53.1,2019
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Retail Pharmacy,2021Q2,2021,81.5,101092,21300,10.6,11.9,75.3,37.0,2019
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,China,Retail Pharmacy,2022Q2,2022,17.25,14812,5227,12.8,28.3,,25.7,2021
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,Japan,Retail Pharmacy,2024Q3,2024,76.45,70742,23812,34.9,28.1,61.4,36.8,2017
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,US,Hospital,2023Q4,2023,129.69,106975,46647,33.4,22.8,73.5,51.1,2012
+Entresto,Novartis,Cardiovascular,ARNI,China,Hospital,2025Q4,2025,70.82,49936,8823,15.9,,88.5,19.3,2015
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Hospital,2020Q4,2020,118.74,140874,41251,3.3,12.7,,50.3,2019
+Opdivo,BMS,Oncology,PD-1 Inhibitor,EU,Hospital,2020Q4,2020,102.12,33575,11266,34.1,17.1,72.2,16.7,2014
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,US,Hospital,2024Q1,2024,140.46,54466,22349,6.1,54.7,74.1,57.2,2015
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Mail Order,2022Q3,2022,87.14,40736,10086,22.5,67.8,76.7,60.0,2014
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,US,Hospital,2023Q4,2023,126.86,56650,11791,17.5,36.8,64.5,44.8,2013
+Keytruda,Merck,Oncology,PD-1 Inhibitor,US,Retail Pharmacy,2021Q1,2021,148.9,70438,12442,22.7,18.2,91.8,42.2,2014
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Hospital,2021Q2,2021,167.26,68227,15107,29.1,55.9,83.3,56.3,2014
+Humira,AbbVie,Immunology,TNF Inhibitor,Rest of World,Mail Order,2024Q2,2024,8.21,9423,4083,34.6,13.8,83.1,31.9,2002
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,US,Retail Pharmacy,2022Q4,2022,244.74,234864,62694,12.4,74.5,54.1,48.1,2017
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,US,Retail Pharmacy,2021Q3,2021,125.79,58008,18370,11.0,38.8,57.6,34.0,2013
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,China,Hospital,2025Q1,2025,70.19,91828,27154,13.0,49.3,71.9,34.9,2019
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,Japan,Specialty Pharmacy,2025Q4,2025,110.35,82620,18857,22.0,8.1,73.0,37.1,2017
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,EU,Retail Pharmacy,2021Q2,2021,54.1,26143,5596,11.1,36.0,,36.4,2021
+Revlimid,BMS,Oncology,Immunomodulator,Japan,Hospital,2023Q3,2023,45.88,19476,7561,6.0,38.2,61.5,28.9,2005
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,US,Hospital,2022Q1,2022,241.81,87583,18124,15.3,7.7,58.6,42.9,2013
+Revlimid,BMS,Oncology,Immunomodulator,US,Specialty Pharmacy,2023Q4,2023,154.99,106505,41397,15.7,16.9,53.9,49.0,2005
+Revlimid,BMS,Oncology,Immunomodulator,EU,Specialty Pharmacy,2020Q3,2020,147.86,91627,35936,15.7,17.7,81.6,17.5,2005
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,EU,Specialty Pharmacy,2020Q4,2020,8.73,5149,1618,5.5,81.7,,10.9,2021
+Keytruda,Merck,Oncology,PD-1 Inhibitor,China,Hospital,2025Q2,2025,30.43,10985,2650,27.0,18.0,73.9,37.0,2014
+Opdivo,BMS,Oncology,PD-1 Inhibitor,EU,Hospital,2024Q1,2024,140.32,67710,13212,29.8,10.4,58.9,28.1,2014
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,EU,Specialty Pharmacy,2022Q3,2022,163.03,121324,27560,21.1,35.4,,16.8,2012
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Retail Pharmacy,2021Q2,2021,246.92,154363,35281,16.0,29.4,55.7,50.4,2014
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,EU,Retail Pharmacy,2021Q1,2021,188.58,65783,27730,5.7,27.8,69.3,39.0,2013
+Revlimid,BMS,Oncology,Immunomodulator,US,Retail Pharmacy,2023Q4,2023,161.14,49046,15026,5.0,19.5,61.5,51.0,2005
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,US,Mail Order,2022Q3,2022,232.74,86547,16096,5.5,92.0,63.0,43.5,2013
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,EU,Retail Pharmacy,2025Q4,2025,181.26,194760,43860,4.3,,95.6,12.5,2017
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,EU,Specialty Pharmacy,2020Q2,2020,127.68,43169,18683,14.1,6.6,80.4,27.9,2013
+Keytruda,Merck,Oncology,PD-1 Inhibitor,China,Hospital,2021Q3,2021,100.58,61570,26961,23.1,36.8,78.0,19.0,2014
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,China,Hospital,2020Q3,2020,67.16,46163,17226,18.8,6.1,61.0,29.0,2017
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,Japan,Hospital,2020Q2,2020,5.0,2197,478,4.5,6.8,,13.1,2021
+Entresto,Novartis,Cardiovascular,ARNI,US,Retail Pharmacy,2023Q3,2023,255.75,191866,71515,13.4,31.5,82.4,62.5,2015
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,EU,Hospital,2024Q1,2024,156.68,101344,43598,7.7,46.6,75.3,30.5,2019
+Keytruda,Merck,Oncology,PD-1 Inhibitor,US,Specialty Pharmacy,2025Q3,2025,251.72,87842,15538,30.5,40.3,90.6,64.2,2014
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,Japan,Specialty Pharmacy,2020Q4,2020,32.2,29035,7173,5.1,27.3,69.7,38.8,2017
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Specialty Pharmacy,2025Q3,2025,250.38,74103,17734,14.0,53.0,,30.0,2021
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,China,Specialty Pharmacy,2023Q2,2023,48.07,26193,11144,5.4,84.7,68.7,30.9,2013
+Opdivo,BMS,Oncology,PD-1 Inhibitor,Rest of World,Retail Pharmacy,2022Q4,2022,44.59,10213,2785,27.8,,,33.5,2014
+Opdivo,BMS,Oncology,PD-1 Inhibitor,Japan,Mail Order,2021Q4,2021,117.27,86481,24248,16.5,10.8,73.3,25.7,2014
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,China,Retail Pharmacy,2024Q3,2024,70.4,33798,8117,16.4,26.9,62.4,39.7,2013
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,Rest of World,Hospital,2023Q2,2023,15.45,9331,2948,11.8,28.8,93.0,17.8,2017
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,China,Specialty Pharmacy,2024Q4,2024,77.34,108283,37243,5.5,23.3,86.8,13.8,2019
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,Rest of World,Specialty Pharmacy,2023Q2,2023,17.72,10610,3961,6.0,22.9,68.0,17.9,2015
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,EU,Hospital,2023Q3,2023,120.63,32580,12107,9.8,11.8,,13.5,2013
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,US,Specialty Pharmacy,2020Q2,2020,259.44,233998,91742,31.6,20.2,50.5,33.5,2012
+Keytruda,Merck,Oncology,PD-1 Inhibitor,EU,Specialty Pharmacy,2022Q4,2022,118.8,38615,10370,20.4,27.8,62.5,29.6,2014
+Revlimid,BMS,Oncology,Immunomodulator,US,Hospital,2020Q4,2020,123.56,46390,7473,6.9,106.6,87.9,64.0,2005
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,Japan,Specialty Pharmacy,2023Q4,2023,95.22,101373,41296,33.8,13.0,53.4,26.1,2017
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,US,Specialty Pharmacy,2020Q1,2020,196.01,150281,48576,9.6,32.0,69.0,40.3,2015
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,US,Specialty Pharmacy,2020Q1,2020,232.4,250321,108937,17.3,34.3,65.3,47.9,2017
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,EU,Hospital,2023Q1,2023,137.37,113552,30791,18.7,14.6,75.4,21.6,2012
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,US,Specialty Pharmacy,2025Q3,2025,189.77,143201,42154,11.4,37.1,60.1,54.7,2017
+Opdivo,BMS,Oncology,PD-1 Inhibitor,Rest of World,Retail Pharmacy,2023Q1,2023,44.73,20521,7311,17.0,5.5,89.3,19.5,2014
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,EU,Specialty Pharmacy,2022Q1,2022,105.65,64667,19300,17.6,27.2,,14.1,2019
+Revlimid,BMS,Oncology,Immunomodulator,US,Retail Pharmacy,2025Q2,2025,80.75,37632,10516,15.1,5.7,60.7,51.3,2005
+Revlimid,BMS,Oncology,Immunomodulator,Rest of World,Mail Order,2025Q4,2025,19.43,10082,2903,9.0,10.6,63.5,18.9,2005
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,EU,Retail Pharmacy,2023Q1,2023,64.02,67823,21575,17.3,25.8,57.8,35.5,2017
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,China,Mail Order,2022Q4,2022,17.92,5709,2438,3.3,11.9,,32.3,2021
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,EU,Retail Pharmacy,2022Q4,2022,132.09,55432,19492,9.4,15.5,84.2,25.6,2013
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Hospital,2022Q1,2022,205.81,112774,42518,24.9,34.9,63.4,49.9,2014
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,Japan,Hospital,2022Q2,2022,78.4,92459,22296,15.4,21.9,,26.5,2017
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Retail Pharmacy,2025Q2,2025,170.98,214949,81456,26.4,107.6,80.6,63.7,2017
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,EU,Hospital,2023Q2,2023,94.76,50517,21164,12.7,28.2,51.8,14.2,2015
+Humira,AbbVie,Immunology,TNF Inhibitor,China,Hospital,2023Q3,2023,21.7,20751,5387,21.8,28.1,97.7,34.3,2002
+Entresto,Novartis,Cardiovascular,ARNI,US,Retail Pharmacy,2021Q1,2021,265.73,154166,34636,13.3,25.6,,40.4,2015
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,China,Retail Pharmacy,2020Q2,2020,5.0,1385,220,16.9,6.4,,22.2,2021
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,China,Retail Pharmacy,2020Q2,2020,15.37,8753,2324,10.6,18.1,83.3,13.8,2019
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,EU,Retail Pharmacy,2021Q1,2021,44.42,17528,5213,17.7,7.0,,22.7,2021
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Specialty Pharmacy,2022Q4,2022,123.89,71004,23885,17.7,18.5,,51.0,2021
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Specialty Pharmacy,2021Q4,2021,230.16,163934,70975,20.6,30.9,54.0,46.4,2017
+Entresto,Novartis,Cardiovascular,ARNI,EU,Retail Pharmacy,2025Q2,2025,159.81,200901,45818,9.9,12.7,69.8,31.0,2015
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,China,Hospital,2020Q3,2020,62.83,49473,21874,24.0,11.1,93.9,14.2,2017
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,China,Retail Pharmacy,2023Q3,2023,68.84,60253,25218,12.9,14.1,70.8,22.3,2017
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Retail Pharmacy,2022Q4,2022,47.28,32964,14508,27.8,18.4,62.4,49.4,2017
+Entresto,Novartis,Cardiovascular,ARNI,EU,Specialty Pharmacy,2022Q2,2022,100.98,93422,18254,5.8,7.1,98.0,19.4,2015
+Entresto,Novartis,Cardiovascular,ARNI,EU,Specialty Pharmacy,2025Q4,2025,148.34,69182,25509,9.8,17.9,70.7,16.7,2015
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Retail Pharmacy,2021Q2,2021,88.79,33744,13509,13.2,69.5,,37.0,2021
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,Japan,Retail Pharmacy,2020Q1,2020,49.14,30638,11407,5.0,25.5,87.3,34.1,2015
+Entresto,Novartis,Cardiovascular,ARNI,EU,Hospital,2021Q4,2021,122.15,79480,13900,4.2,28.6,66.1,32.5,2015
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,EU,Hospital,2024Q3,2024,126.13,117792,48158,31.4,58.4,52.6,37.0,2012
+Revlimid,BMS,Oncology,Immunomodulator,China,Hospital,2022Q1,2022,33.91,14364,4747,12.8,21.6,96.3,17.6,2005
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,US,Specialty Pharmacy,2024Q2,2024,239.41,109156,29862,3.6,8.7,76.9,55.8,2015
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,US,Retail Pharmacy,2021Q4,2021,130.28,102125,24222,30.9,8.1,68.8,56.6,2012
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,EU,Retail Pharmacy,2020Q3,2020,145.66,179926,43251,32.3,41.4,81.3,25.5,2012
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,Japan,Specialty Pharmacy,2020Q2,2020,58.74,26654,8291,10.3,19.2,63.4,17.5,2013
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,China,Mail Order,2025Q1,2025,61.38,52993,20982,8.5,120.0,42.3,16.7,2019
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,China,Hospital,2024Q2,2024,51.34,52717,11048,9.9,13.0,77.2,23.2,2019
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,EU,Mail Order,2024Q4,2024,129.73,215309,77309,34.2,43.2,76.8,10.5,2012
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,US,Hospital,2022Q3,2022,311.04,161777,32289,14.8,13.0,69.0,50.7,2013
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Hospital,2020Q3,2020,111.91,49396,19501,32.6,7.5,72.1,32.5,2014
+Entresto,Novartis,Cardiovascular,ARNI,US,Hospital,2020Q4,2020,194.81,168716,35673,15.9,10.0,92.9,56.5,2015
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,US,Retail Pharmacy,2020Q2,2020,145.51,61987,21773,17.3,41.8,69.5,31.1,2015
+Humira,AbbVie,Immunology,TNF Inhibitor,US,Retail Pharmacy,2022Q1,2022,82.14,83642,34225,31.9,13.0,58.0,53.9,2002
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,EU,Hospital,2023Q3,2023,95.73,54682,14190,7.5,45.3,61.5,14.4,2013
+Keytruda,Merck,Oncology,PD-1 Inhibitor,EU,Specialty Pharmacy,2024Q2,2024,86.83,16457,7137,22.5,16.6,92.5,24.2,2014
+Entresto,Novartis,Cardiovascular,ARNI,Rest of World,Specialty Pharmacy,2023Q4,2023,58.19,61609,26404,7.0,6.9,56.4,24.9,2015
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,EU,Retail Pharmacy,2022Q2,2022,103.17,50298,17578,4.2,46.7,80.0,28.4,2013
+Entresto,Novartis,Cardiovascular,ARNI,US,Specialty Pharmacy,2021Q4,2021,128.53,73071,25317,14.7,5.0,80.3,31.7,2015
+Humira,AbbVie,Immunology,TNF Inhibitor,EU,Hospital,2022Q1,2022,66.67,43498,12067,21.3,12.3,80.4,26.5,2002
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,EU,Hospital,2022Q2,2022,34.02,27728,10866,7.1,18.6,,35.6,2021
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,Japan,Specialty Pharmacy,2025Q2,2025,48.86,32153,13789,27.8,7.2,,12.1,2012
+Revlimid,BMS,Oncology,Immunomodulator,US,Specialty Pharmacy,2025Q2,2025,82.81,37144,16207,10.1,33.5,70.7,55.6,2005
+Humira,AbbVie,Immunology,TNF Inhibitor,Rest of World,Hospital,2020Q1,2020,17.53,13887,3723,18.8,31.8,66.9,30.0,2002
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,EU,Hospital,2022Q2,2022,148.46,100589,20021,29.2,27.7,74.0,21.7,2017
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,Rest of World,Hospital,2023Q2,2023,22.86,13096,2299,7.8,14.2,71.3,27.5,2019
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,Rest of World,Specialty Pharmacy,2025Q3,2025,62.67,131969,23043,25.8,18.6,59.1,32.4,2017
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,US,Hospital,2025Q1,2025,320.03,186963,40854,13.2,21.5,59.5,51.4,2015
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,US,Specialty Pharmacy,2022Q3,2022,124.09,77345,33852,12.6,17.5,89.0,45.7,2017
+Keytruda,Merck,Oncology,PD-1 Inhibitor,EU,Mail Order,2023Q3,2023,136.68,40560,17934,28.6,91.6,90.7,38.3,2014
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,China,Specialty Pharmacy,2021Q1,2021,76.55,26829,6511,12.3,9.1,67.9,34.2,2013
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Mail Order,2022Q1,2022,89.73,68178,18309,13.6,10.6,,52.9,2021
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,US,Hospital,2022Q2,2022,253.73,110942,18949,12.9,6.8,64.2,35.9,2015
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Hospital,2020Q3,2020,217.45,79538,30910,15.6,11.2,53.9,48.0,2014
+Revlimid,BMS,Oncology,Immunomodulator,EU,Mail Order,2020Q4,2020,144.01,48026,18846,14.1,19.9,64.0,38.6,2005
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Retail Pharmacy,2022Q1,2022,189.9,83576,24312,17.1,7.1,70.0,32.9,2014
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,Japan,Mail Order,2021Q1,2021,63.53,39398,14019,34.5,68.0,69.6,14.6,2012
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,US,Hospital,2025Q3,2025,214.44,117192,35764,5.9,20.2,82.2,48.8,2013
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,Rest of World,Specialty Pharmacy,2025Q2,2025,21.03,22050,4107,16.8,12.6,75.2,12.0,2017
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,Japan,Hospital,2022Q1,2022,73.25,30667,12590,11.9,46.7,86.1,19.3,2015
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,China,Specialty Pharmacy,2020Q4,2020,82.34,103196,27517,20.8,23.9,65.1,27.4,2017
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,China,Hospital,2023Q1,2023,75.83,71025,23181,25.5,15.5,66.3,26.8,2017
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,EU,Retail Pharmacy,2021Q3,2021,87.3,129440,29734,4.1,51.0,63.2,12.1,2019
+Entresto,Novartis,Cardiovascular,ARNI,Rest of World,Mail Order,2022Q4,2022,61.15,44553,11281,11.5,26.9,87.6,31.1,2015
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,US,Specialty Pharmacy,2022Q1,2022,303.13,178763,74641,8.4,8.1,65.0,31.1,2013
+Humira,AbbVie,Immunology,TNF Inhibitor,US,Hospital,2022Q2,2022,81.1,58663,10575,28.4,6.4,60.9,45.7,2002
+Keytruda,Merck,Oncology,PD-1 Inhibitor,Rest of World,Specialty Pharmacy,2023Q3,2023,43.45,16173,2563,33.6,31.4,82.7,34.8,2014
+Keytruda,Merck,Oncology,PD-1 Inhibitor,China,Retail Pharmacy,2022Q4,2022,49.24,23563,5407,26.4,58.9,,19.1,2014
+Revlimid,BMS,Oncology,Immunomodulator,China,Hospital,2025Q1,2025,27.88,11755,4992,13.7,36.5,84.7,12.6,2005
+Revlimid,BMS,Oncology,Immunomodulator,US,Retail Pharmacy,2025Q1,2025,130.04,58971,15726,4.3,37.5,76.7,52.4,2005
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,US,Hospital,2020Q4,2020,294.99,227795,94748,21.1,16.9,75.9,38.2,2012
+Entresto,Novartis,Cardiovascular,ARNI,China,Specialty Pharmacy,2021Q3,2021,88.48,77083,17144,12.5,15.3,59.1,17.3,2015
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Retail Pharmacy,2023Q2,2023,125.65,55547,10026,6.4,23.3,,51.3,2021
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,Japan,Mail Order,2022Q3,2022,24.92,13176,3992,15.2,41.0,,14.0,2021
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,Japan,Specialty Pharmacy,2021Q1,2021,37.76,44434,10881,10.0,101.5,84.1,16.2,2017
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,China,Mail Order,2020Q1,2020,50.76,27530,5907,17.7,22.7,68.2,25.1,2013
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,US,Hospital,2020Q1,2020,133.59,40344,10611,9.5,39.9,58.5,58.1,2013
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,China,Retail Pharmacy,2022Q2,2022,34.1,22934,8197,17.2,43.9,,35.3,2021
+Entresto,Novartis,Cardiovascular,ARNI,US,Hospital,2020Q2,2020,250.91,228165,69413,9.2,7.1,55.6,51.9,2015
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,Japan,Specialty Pharmacy,2023Q2,2023,52.35,13924,3425,14.0,15.6,,33.0,2021
+Humira,AbbVie,Immunology,TNF Inhibitor,US,Specialty Pharmacy,2025Q3,2025,71.85,50091,18642,30.3,19.2,59.6,59.4,2002
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,US,Specialty Pharmacy,2022Q1,2022,123.96,151855,44179,16.2,62.3,85.5,49.4,2017
+Humira,AbbVie,Immunology,TNF Inhibitor,EU,Specialty Pharmacy,2024Q4,2024,42.98,38427,9448,18.6,6.0,76.5,37.9,2002
+Revlimid,BMS,Oncology,Immunomodulator,US,Specialty Pharmacy,2020Q4,2020,110.53,79351,31921,11.0,14.7,98.0,40.4,2005
+Keytruda,Merck,Oncology,PD-1 Inhibitor,US,Mail Order,2022Q1,2022,147.36,73011,31844,25.8,12.2,84.4,37.9,2014
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,Japan,Retail Pharmacy,2023Q3,2023,21.11,6668,1250,12.4,40.3,,28.4,2021
+Entresto,Novartis,Cardiovascular,ARNI,US,Hospital,2025Q2,2025,252.45,254990,59401,13.4,46.5,91.6,63.7,2015
+Entresto,Novartis,Cardiovascular,ARNI,Rest of World,Hospital,2023Q2,2023,55.02,55188,11726,6.2,29.2,64.7,29.8,2015
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,Japan,Retail Pharmacy,2025Q1,2025,54.14,20841,5102,13.9,6.8,76.4,38.1,2015
+Entresto,Novartis,Cardiovascular,ARNI,US,Retail Pharmacy,2023Q1,2023,212.27,163820,71343,11.8,7.4,69.3,39.5,2015
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Specialty Pharmacy,2022Q4,2022,160.65,223850,56945,11.3,29.7,77.1,58.8,2019
+Entresto,Novartis,Cardiovascular,ARNI,US,Hospital,2022Q3,2022,265.02,248841,93351,6.8,34.6,74.2,62.8,2015
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,US,Specialty Pharmacy,2024Q1,2024,201.64,165180,73350,3.9,18.9,75.4,51.7,2017
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Hospital,2024Q1,2024,218.84,237934,100314,25.8,,,51.6,2017
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,EU,Mail Order,2021Q1,2021,116.88,47880,19785,9.6,16.8,69.8,34.9,2013
+Entresto,Novartis,Cardiovascular,ARNI,Rest of World,Retail Pharmacy,2025Q3,2025,39.33,36852,15261,6.5,17.4,76.4,31.8,2015
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,China,Hospital,2021Q2,2021,60.8,41867,8768,9.3,19.2,57.5,24.9,2015
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Hospital,2023Q3,2023,274.51,217757,84739,10.0,10.4,75.3,48.5,2019
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Hospital,2023Q4,2023,296.35,213908,78540,22.0,33.0,64.5,36.4,2017
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Specialty Pharmacy,2025Q2,2025,57.02,47071,17706,7.9,16.8,86.8,31.9,2019
+Entresto,Novartis,Cardiovascular,ARNI,China,Hospital,2022Q4,2022,65.0,64763,18010,5.2,31.1,62.1,31.3,2015
+Entresto,Novartis,Cardiovascular,ARNI,EU,Hospital,2024Q1,2024,208.02,167806,50717,11.6,21.8,58.5,37.9,2015
+Keytruda,Merck,Oncology,PD-1 Inhibitor,EU,Specialty Pharmacy,2021Q4,2021,62.95,31096,4895,34.4,24.2,88.4,24.2,2014
+Humira,AbbVie,Immunology,TNF Inhibitor,Japan,Specialty Pharmacy,2022Q4,2022,41.72,29691,4887,34.9,9.1,69.2,37.2,2002
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Retail Pharmacy,2020Q1,2020,187.0,60536,23987,26.2,86.7,50.2,56.2,2014
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,Rest of World,Retail Pharmacy,2023Q3,2023,37.13,27181,4303,3.7,7.3,84.4,20.8,2017
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Hospital,2024Q4,2024,129.84,69718,20423,8.0,45.3,,49.3,2021
+Humira,AbbVie,Immunology,TNF Inhibitor,China,Hospital,2021Q3,2021,11.83,7292,2276,28.3,41.3,98.0,22.6,2002
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,China,Mail Order,2020Q1,2020,76.87,60677,14666,26.1,46.7,72.6,29.4,2012
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Hospital,2022Q3,2022,315.81,315678,75160,21.4,5.2,88.7,62.7,2017
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,EU,Specialty Pharmacy,2021Q4,2021,146.3,46087,16215,6.2,29.1,71.4,16.9,2013
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,EU,Specialty Pharmacy,2022Q1,2022,92.07,66659,18206,3.1,15.6,85.4,25.7,2019
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,Japan,Retail Pharmacy,2020Q2,2020,5.0,1537,612,9.4,79.8,,24.7,2021
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,China,Hospital,2022Q1,2022,68.97,36080,9881,5.2,14.1,62.6,21.2,2013
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,US,Specialty Pharmacy,2022Q3,2022,182.13,52671,9999,10.5,20.5,67.6,61.8,2013
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,EU,Retail Pharmacy,2021Q3,2021,75.37,53623,19136,10.0,23.9,69.3,29.5,2013
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Hospital,2024Q4,2024,105.58,83326,31542,3.8,32.3,68.1,50.4,2019
+Opdivo,BMS,Oncology,PD-1 Inhibitor,Japan,Hospital,2024Q2,2024,56.78,19552,5202,19.8,11.4,,39.9,2014
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,China,Hospital,2021Q1,2021,63.42,44567,15125,16.7,12.2,,16.0,2015
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,Japan,Retail Pharmacy,2021Q3,2021,5.0,2653,544,14.1,78.6,,39.5,2021
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,Rest of World,Hospital,2025Q1,2025,29.18,25312,4095,6.3,61.1,84.4,23.2,2017
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,EU,Specialty Pharmacy,2024Q1,2024,283.94,296708,87913,23.1,16.4,85.3,32.2,2017
+Entresto,Novartis,Cardiovascular,ARNI,US,Hospital,2024Q2,2024,208.81,113900,28350,8.5,93.6,89.8,44.3,2015
+Keytruda,Merck,Oncology,PD-1 Inhibitor,US,Hospital,2020Q2,2020,55.09,21434,9311,30.2,5.5,68.7,40.0,2014
+Revlimid,BMS,Oncology,Immunomodulator,US,Specialty Pharmacy,2025Q1,2025,45.28,21897,6547,16.3,37.7,86.0,59.8,2005
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Retail Pharmacy,2024Q3,2024,161.01,71371,17434,11.9,27.2,,60.7,2021
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,China,Mail Order,2023Q2,2023,61.66,43343,7072,22.0,23.6,74.2,16.3,2017
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Retail Pharmacy,2024Q4,2024,155.38,156025,26739,17.4,38.6,79.4,47.1,2019
+Revlimid,BMS,Oncology,Immunomodulator,EU,Hospital,2020Q3,2020,80.33,33924,8611,3.9,35.8,78.0,20.3,2005
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Mail Order,2023Q4,2023,176.81,110326,30970,3.0,18.8,59.1,50.4,2019
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,EU,Specialty Pharmacy,2020Q3,2020,51.83,60388,11111,10.6,86.6,61.9,18.6,2017
+Humira,AbbVie,Immunology,TNF Inhibitor,US,Hospital,2020Q3,2020,80.83,90616,20219,24.1,13.8,48.8,61.4,2002
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Retail Pharmacy,2025Q4,2025,211.8,187330,46672,13.9,15.0,63.3,37.6,2019
+Entresto,Novartis,Cardiovascular,ARNI,Japan,Specialty Pharmacy,2023Q4,2023,80.72,70268,25023,5.2,25.1,84.2,37.4,2015
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Specialty Pharmacy,2021Q1,2021,248.91,251937,68949,15.5,92.9,64.1,46.4,2017
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,US,Retail Pharmacy,2021Q1,2021,126.99,53361,18650,4.0,60.4,73.7,31.2,2015
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Hospital,2020Q4,2020,232.01,144391,60059,34.4,15.5,67.4,57.3,2017
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,EU,Hospital,2022Q4,2022,170.22,157738,65767,24.4,17.6,,29.9,2017
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,EU,Specialty Pharmacy,2023Q3,2023,107.93,35144,10640,15.4,,89.2,18.6,2015
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Retail Pharmacy,2023Q2,2023,278.18,83141,33414,29.2,37.0,88.7,50.6,2014
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Retail Pharmacy,2024Q4,2024,203.02,197027,46615,9.1,120.0,70.5,44.7,2019
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,Japan,Mail Order,2025Q4,2025,92.68,66379,10222,18.3,29.4,64.7,19.3,2012
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,Rest of World,Hospital,2021Q1,2021,6.79,4547,1899,10.8,18.6,96.2,16.2,2019
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Retail Pharmacy,2023Q4,2023,176.67,108598,17399,17.1,6.0,66.5,61.6,2017
+Entresto,Novartis,Cardiovascular,ARNI,Rest of World,Retail Pharmacy,2022Q2,2022,37.97,21620,4725,7.9,10.9,59.3,26.5,2015
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,US,Specialty Pharmacy,2022Q2,2022,157.96,252304,97283,19.1,10.8,81.3,54.5,2012
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,US,Hospital,2021Q4,2021,212.75,83362,17748,12.2,5.4,68.4,54.4,2015
+Keytruda,Merck,Oncology,PD-1 Inhibitor,Rest of World,Specialty Pharmacy,2022Q2,2022,39.7,16664,2920,32.3,19.5,69.9,20.7,2014
+Entresto,Novartis,Cardiovascular,ARNI,Rest of World,Retail Pharmacy,2023Q2,2023,66.27,113440,35911,5.8,10.7,55.3,39.9,2015
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,EU,Retail Pharmacy,2020Q1,2020,76.0,45435,13557,28.4,9.6,69.6,21.4,2017
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,China,Retail Pharmacy,2024Q1,2024,44.38,32913,10847,17.6,24.1,,19.1,2021
+Keytruda,Merck,Oncology,PD-1 Inhibitor,China,Specialty Pharmacy,2021Q3,2021,65.08,37352,6734,26.3,37.9,80.3,33.5,2014
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,US,Hospital,2021Q4,2021,168.46,139133,38987,7.7,36.1,66.6,43.4,2017
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Hospital,2024Q1,2024,269.25,176400,38306,25.2,19.0,59.7,34.7,2017
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,Japan,Mail Order,2023Q3,2023,54.86,40344,13452,7.4,17.2,59.7,39.6,2019
+Keytruda,Merck,Oncology,PD-1 Inhibitor,US,Hospital,2022Q4,2022,192.36,76714,17747,34.0,93.2,56.6,40.7,2014
+Opdivo,BMS,Oncology,PD-1 Inhibitor,Japan,Hospital,2024Q4,2024,83.71,44703,16898,21.7,33.8,70.8,16.4,2014
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,China,Retail Pharmacy,2024Q1,2024,29.6,48309,18155,14.5,56.8,71.4,34.1,2017
+Humira,AbbVie,Immunology,TNF Inhibitor,China,Retail Pharmacy,2020Q3,2020,26.62,18637,7581,19.3,67.8,82.5,35.8,2002
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,Rest of World,Retail Pharmacy,2025Q3,2025,42.34,13265,3845,17.6,68.5,,24.3,2013
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Specialty Pharmacy,2021Q3,2021,301.46,318901,115863,23.8,15.4,61.9,32.2,2017
+Entresto,Novartis,Cardiovascular,ARNI,US,Hospital,2025Q2,2025,154.05,121391,50389,16.2,7.5,97.0,43.8,2015
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,China,Hospital,2024Q3,2024,43.77,111072,18426,18.0,10.6,71.8,33.9,2012
+Keytruda,Merck,Oncology,PD-1 Inhibitor,China,Specialty Pharmacy,2020Q3,2020,50.23,13327,2988,28.2,63.1,75.3,11.6,2014
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Mail Order,2020Q3,2020,113.13,89036,39272,17.7,9.9,66.8,60.3,2019
+Humira,AbbVie,Immunology,TNF Inhibitor,Japan,Specialty Pharmacy,2024Q4,2024,35.3,34122,10149,22.7,15.9,60.4,18.9,2002
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,EU,Specialty Pharmacy,2021Q1,2021,152.56,51294,13272,11.2,25.6,49.4,16.1,2015
+Entresto,Novartis,Cardiovascular,ARNI,US,Mail Order,2023Q2,2023,189.09,120405,26990,13.2,13.9,86.9,56.1,2015
+Keytruda,Merck,Oncology,PD-1 Inhibitor,US,Hospital,2021Q2,2021,88.91,43387,11628,27.4,89.5,83.0,31.7,2014
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,EU,Hospital,2020Q2,2020,140.78,141534,46552,24.7,23.1,53.6,35.8,2012
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,EU,Retail Pharmacy,2025Q2,2025,100.63,89501,32232,5.8,120.0,,16.0,2019
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,EU,Hospital,2024Q4,2024,73.03,29284,7751,11.6,28.4,67.2,27.0,2015
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,US,Retail Pharmacy,2021Q2,2021,181.84,83766,19489,17.5,32.1,87.4,60.5,2013
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,US,Hospital,2024Q1,2024,115.67,46910,12161,13.1,6.0,74.7,30.0,2013
+Revlimid,BMS,Oncology,Immunomodulator,US,Specialty Pharmacy,2020Q4,2020,85.9,53444,10709,4.4,19.8,,45.4,2005
+Keytruda,Merck,Oncology,PD-1 Inhibitor,EU,Specialty Pharmacy,2023Q3,2023,41.62,19598,6008,21.8,19.6,64.0,20.7,2014
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Hospital,2023Q2,2023,368.59,537862,198068,15.7,8.8,75.4,60.2,2017
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,China,Retail Pharmacy,2022Q2,2022,50.74,38162,8635,7.7,40.0,81.5,38.7,2019
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Mail Order,2020Q3,2020,5.0,1626,530,16.7,10.6,,64.2,2021
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,China,Specialty Pharmacy,2022Q2,2022,31.35,11798,2209,14.5,6.8,67.1,39.2,2015
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Hospital,2024Q1,2024,192.82,223185,37645,23.9,74.5,70.5,45.0,2017
+Revlimid,BMS,Oncology,Immunomodulator,Rest of World,Retail Pharmacy,2024Q4,2024,15.79,9415,2552,17.3,54.6,71.3,20.4,2005
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,China,Hospital,2021Q3,2021,23.82,17006,4467,8.7,19.8,65.0,33.0,2015
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,EU,Specialty Pharmacy,2021Q1,2021,94.63,55982,11804,15.4,15.1,87.1,10.7,2017
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,Japan,Retail Pharmacy,2022Q3,2022,49.95,54137,14259,10.8,21.0,96.8,23.1,2019
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,EU,Mail Order,2024Q2,2024,67.82,44646,8147,15.3,13.0,94.0,28.8,2019
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,EU,Hospital,2022Q2,2022,86.06,33141,13154,15.6,26.6,,28.4,2021
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,Rest of World,Hospital,2020Q1,2020,11.38,12383,4644,7.6,22.0,62.4,39.1,2019
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Hospital,2023Q4,2023,113.78,39271,5929,9.8,15.6,,42.2,2021
+Opdivo,BMS,Oncology,PD-1 Inhibitor,Rest of World,Mail Order,2021Q2,2021,42.5,12202,3967,15.6,14.9,,11.4,2014
+Humira,AbbVie,Immunology,TNF Inhibitor,Rest of World,Specialty Pharmacy,2020Q1,2020,15.13,18007,5967,21.1,8.5,82.2,39.6,2002
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Hospital,2020Q4,2020,203.03,190580,71142,28.8,7.3,83.3,42.3,2017
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,China,Hospital,2023Q4,2023,48.23,16453,4927,17.4,45.1,55.1,31.8,2013
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,China,Retail Pharmacy,2023Q3,2023,42.47,45385,17904,15.1,18.4,80.0,31.8,2017
+Revlimid,BMS,Oncology,Immunomodulator,EU,Retail Pharmacy,2024Q3,2024,57.39,28152,12112,8.7,27.2,72.3,34.8,2005
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,US,Hospital,2025Q1,2025,106.85,78883,31202,29.4,12.3,79.2,36.7,2012
+Opdivo,BMS,Oncology,PD-1 Inhibitor,EU,Hospital,2023Q4,2023,126.78,45745,11635,29.3,13.1,75.1,23.0,2014
+Revlimid,BMS,Oncology,Immunomodulator,Rest of World,Specialty Pharmacy,2021Q3,2021,21.55,7790,3029,5.9,16.9,78.7,23.2,2005
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,Japan,Specialty Pharmacy,2024Q4,2024,47.62,43373,10354,4.7,76.1,71.0,28.0,2017
+Humira,AbbVie,Immunology,TNF Inhibitor,Japan,Hospital,2023Q2,2023,22.84,14059,3155,22.1,40.8,81.8,31.5,2002
+Humira,AbbVie,Immunology,TNF Inhibitor,China,Specialty Pharmacy,2024Q3,2024,31.1,28324,8401,17.2,36.2,83.9,26.8,2002
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Mail Order,2025Q2,2025,322.59,212560,84681,30.9,25.2,75.6,50.5,2017
+Humira,AbbVie,Immunology,TNF Inhibitor,China,Retail Pharmacy,2020Q3,2020,36.32,61058,11911,34.4,16.0,65.0,39.1,2002
+Humira,AbbVie,Immunology,TNF Inhibitor,China,Retail Pharmacy,2023Q4,2023,30.9,20486,5183,29.9,13.2,,12.9,2002
+Humira,AbbVie,Immunology,TNF Inhibitor,Rest of World,Mail Order,2021Q2,2021,17.74,22100,5931,24.3,58.8,78.4,15.3,2002
+Revlimid,BMS,Oncology,Immunomodulator,Rest of World,Hospital,2023Q2,2023,29.71,12301,2684,9.0,21.1,81.5,19.4,2005
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,EU,Hospital,2020Q1,2020,61.33,45130,13393,3.5,31.5,72.4,27.1,2017
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Specialty Pharmacy,2023Q4,2023,179.72,151889,57483,3.8,12.6,84.7,56.9,2019
+Keytruda,Merck,Oncology,PD-1 Inhibitor,US,Mail Order,2023Q1,2023,201.45,67287,16319,17.5,10.4,72.9,59.2,2014
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,Rest of World,Mail Order,2025Q2,2025,26.42,28807,8553,17.7,103.5,53.3,37.5,2017
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,Rest of World,Hospital,2025Q2,2025,45.02,31459,9312,28.6,40.3,66.6,35.3,2017
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,EU,Specialty Pharmacy,2022Q1,2022,180.77,160418,49944,17.4,21.0,72.0,29.7,2017
+Entresto,Novartis,Cardiovascular,ARNI,China,Specialty Pharmacy,2024Q3,2024,53.83,41324,17609,6.2,34.9,61.4,19.2,2015
+Keytruda,Merck,Oncology,PD-1 Inhibitor,China,Specialty Pharmacy,2024Q2,2024,44.55,32381,6335,27.9,12.5,76.8,19.0,2014
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,US,Retail Pharmacy,2022Q3,2022,217.39,153001,38503,12.4,25.0,76.8,54.4,2017
+Keytruda,Merck,Oncology,PD-1 Inhibitor,US,Specialty Pharmacy,2023Q1,2023,155.37,80489,34179,22.8,20.6,81.6,33.1,2014
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,Japan,Hospital,2024Q3,2024,40.44,15300,3921,8.1,50.6,,29.5,2021
+Humira,AbbVie,Immunology,TNF Inhibitor,US,Retail Pharmacy,2022Q4,2022,51.93,35731,6432,17.2,25.5,97.1,59.1,2002
+Revlimid,BMS,Oncology,Immunomodulator,EU,Specialty Pharmacy,2021Q2,2021,52.39,17103,3397,7.1,22.2,67.2,34.4,2005
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Hospital,2023Q3,2023,124.72,89054,38415,15.5,11.2,,54.7,2021
+Revlimid,BMS,Oncology,Immunomodulator,EU,Hospital,2024Q3,2024,45.73,47204,19093,13.2,5.5,74.2,39.7,2005
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,EU,Specialty Pharmacy,2021Q4,2021,118.56,36617,10333,11.1,30.7,,30.4,2015
+Keytruda,Merck,Oncology,PD-1 Inhibitor,China,Mail Order,2021Q4,2021,63.94,25738,9865,31.1,19.4,84.0,17.1,2014
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,EU,Specialty Pharmacy,2020Q4,2020,134.29,87303,39173,28.8,31.6,64.6,21.8,2017
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,Japan,Hospital,2022Q1,2022,39.65,13151,1981,8.7,54.7,56.8,23.1,2013
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,EU,Mail Order,2020Q2,2020,121.02,151663,67051,15.4,28.0,98.0,23.7,2013
+Revlimid,BMS,Oncology,Immunomodulator,US,Specialty Pharmacy,2025Q3,2025,93.14,56027,16851,9.8,50.2,84.0,62.2,2005
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,China,Hospital,2025Q4,2025,55.37,27185,7989,3.2,10.7,,15.8,2013
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,US,Specialty Pharmacy,2020Q1,2020,297.74,102241,26762,3.5,23.1,77.0,40.1,2015
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,Rest of World,Hospital,2022Q3,2022,53.58,38727,10295,31.1,40.2,66.5,28.2,2012
+Revlimid,BMS,Oncology,Immunomodulator,Rest of World,Retail Pharmacy,2023Q2,2023,21.05,7412,1517,7.4,23.1,68.0,34.3,2005
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,EU,Specialty Pharmacy,2024Q4,2024,118.85,60506,11964,8.7,61.4,92.9,34.1,2013
+Revlimid,BMS,Oncology,Immunomodulator,Rest of World,Retail Pharmacy,2025Q4,2025,18.63,5636,1500,14.6,23.0,63.3,29.6,2005
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,US,Specialty Pharmacy,2025Q2,2025,192.11,181962,33428,26.0,34.7,74.5,62.9,2012
+Humira,AbbVie,Immunology,TNF Inhibitor,Rest of World,Hospital,2025Q1,2025,15.22,15427,4236,28.6,100.4,62.7,12.5,2002
+Revlimid,BMS,Oncology,Immunomodulator,EU,Hospital,2023Q1,2023,67.45,20753,3182,17.2,27.5,93.5,37.8,2005
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,Rest of World,Specialty Pharmacy,2021Q4,2021,41.97,11607,3634,9.8,24.7,57.2,11.8,2015
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Specialty Pharmacy,2021Q1,2021,196.89,128836,34287,25.5,33.1,38.5,60.9,2014
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Retail Pharmacy,2023Q2,2023,127.61,51587,14457,16.5,51.6,71.9,34.5,2014
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Hospital,2024Q3,2024,284.88,102374,43108,15.5,14.9,55.6,63.0,2014
+Revlimid,BMS,Oncology,Immunomodulator,Japan,Hospital,2021Q3,2021,45.4,17460,6535,10.5,22.5,77.5,21.2,2005
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,Japan,Retail Pharmacy,2023Q1,2023,70.31,48539,11898,17.2,23.7,90.9,16.5,2017
+Humira,AbbVie,Immunology,TNF Inhibitor,China,Retail Pharmacy,2024Q2,2024,27.93,25756,7222,32.2,10.4,57.5,30.6,2002
+Entresto,Novartis,Cardiovascular,ARNI,Rest of World,Retail Pharmacy,2021Q2,2021,68.13,72977,30907,6.4,28.7,82.3,14.7,2015
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Retail Pharmacy,2022Q4,2022,76.26,28576,10049,6.6,35.8,,42.4,2021
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Retail Pharmacy,2025Q1,2025,107.75,98141,15661,5.9,44.5,80.9,46.4,2019
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,Rest of World,Hospital,2025Q4,2025,35.06,19461,6481,16.0,38.7,66.3,27.0,2013
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,China,Retail Pharmacy,2023Q3,2023,53.81,45289,19239,26.3,30.0,74.2,17.7,2012
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,US,Hospital,2025Q1,2025,37.1,15505,4832,5.9,48.7,67.1,48.0,2015
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,US,Hospital,2024Q4,2024,213.17,72952,14215,8.4,15.6,67.4,36.1,2015
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,EU,Specialty Pharmacy,2024Q1,2024,108.98,113127,30900,15.2,14.4,58.9,12.1,2017
+Opdivo,BMS,Oncology,PD-1 Inhibitor,EU,Specialty Pharmacy,2023Q4,2023,159.41,46442,16765,26.9,16.4,77.1,31.3,2014
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,China,Mail Order,2020Q2,2020,5.0,1561,399,10.4,5.3,,37.4,2021
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Hospital,2024Q3,2024,161.11,202568,64366,15.2,21.4,84.0,54.8,2019
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Specialty Pharmacy,2023Q4,2023,260.75,651471,102018,23.3,43.1,,40.8,2017
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,US,Retail Pharmacy,2022Q4,2022,37.87,30580,5965,6.0,12.0,42.9,59.4,2013
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,Rest of World,Specialty Pharmacy,2025Q3,2025,9.24,3592,785,5.6,54.3,,17.4,2021
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,US,Specialty Pharmacy,2024Q1,2024,123.13,139700,24529,16.0,30.3,76.3,56.7,2012
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,US,Hospital,2024Q3,2024,126.86,59009,9400,3.5,9.3,86.8,31.6,2017
+Revlimid,BMS,Oncology,Immunomodulator,US,Retail Pharmacy,2022Q3,2022,128.06,71981,17864,8.9,9.2,62.8,58.3,2005
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,China,Hospital,2020Q4,2020,32.15,13859,6038,4.2,24.4,96.0,11.2,2015
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Specialty Pharmacy,2021Q4,2021,61.37,40869,10391,6.8,24.6,,52.4,2021
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Mail Order,2022Q1,2022,102.95,43854,11796,8.1,10.7,,38.5,2021
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,EU,Specialty Pharmacy,2022Q2,2022,89.75,87875,16063,23.8,109.8,82.6,18.0,2012
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,EU,Specialty Pharmacy,2020Q2,2020,207.05,165491,54652,20.2,82.4,72.8,12.2,2017
+Humira,AbbVie,Immunology,TNF Inhibitor,Rest of World,Specialty Pharmacy,2022Q2,2022,8.95,6130,2099,33.9,42.9,71.6,21.4,2002
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Retail Pharmacy,2022Q4,2022,218.9,343978,100367,33.9,81.1,58.6,44.3,2017
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,EU,Specialty Pharmacy,2021Q3,2021,165.28,134615,49040,24.7,29.8,74.8,29.7,2012
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,Rest of World,Retail Pharmacy,2022Q2,2022,51.18,38784,10974,28.3,30.1,61.2,15.9,2012
+Opdivo,BMS,Oncology,PD-1 Inhibitor,Rest of World,Retail Pharmacy,2024Q4,2024,60.81,25512,4487,21.5,20.3,54.8,18.0,2014
+Opdivo,BMS,Oncology,PD-1 Inhibitor,Japan,Hospital,2021Q3,2021,82.38,29993,7516,22.6,8.0,77.4,10.3,2014
+Entresto,Novartis,Cardiovascular,ARNI,US,Specialty Pharmacy,2021Q3,2021,176.08,133311,29904,5.7,13.3,90.4,61.1,2015
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Hospital,2023Q1,2023,83.29,52499,18904,3.6,52.1,,33.0,2021
+Entresto,Novartis,Cardiovascular,ARNI,China,Hospital,2020Q3,2020,65.65,62812,11996,13.3,39.8,81.1,38.9,2015
+Humira,AbbVie,Immunology,TNF Inhibitor,Japan,Retail Pharmacy,2025Q2,2025,26.28,14815,3711,25.4,77.1,65.6,32.8,2002
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,US,Hospital,2020Q4,2020,151.48,46455,9942,11.6,19.7,69.4,36.0,2013
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,US,Hospital,2021Q3,2021,195.44,108197,29394,11.2,31.8,70.3,44.0,2013
+Keytruda,Merck,Oncology,PD-1 Inhibitor,Rest of World,Hospital,2023Q4,2023,50.55,29419,10889,30.5,18.8,60.7,24.2,2014
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,US,Specialty Pharmacy,2021Q1,2021,127.54,123031,29998,6.5,18.4,67.7,30.1,2017
+Humira,AbbVie,Immunology,TNF Inhibitor,EU,Specialty Pharmacy,2024Q1,2024,40.87,42790,10580,33.9,7.9,79.3,31.3,2002
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Hospital,2021Q1,2021,37.78,27462,4359,15.6,17.6,,40.5,2021
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,EU,Retail Pharmacy,2023Q2,2023,141.27,64952,21631,6.0,11.5,68.9,12.6,2013
+Revlimid,BMS,Oncology,Immunomodulator,EU,Specialty Pharmacy,2025Q4,2025,66.56,22447,4563,12.1,11.8,81.9,21.4,2005
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,EU,Hospital,2025Q3,2025,127.76,114971,40422,26.3,45.0,46.5,26.4,2012
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,US,Hospital,2024Q2,2024,359.61,312810,116243,16.1,9.6,52.9,42.2,2017
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,US,Retail Pharmacy,2020Q2,2020,292.41,436073,105531,28.3,12.1,78.8,35.4,2012
+Humira,AbbVie,Immunology,TNF Inhibitor,US,Retail Pharmacy,2025Q2,2025,48.03,52428,8715,33.3,25.5,76.2,38.6,2002
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,EU,Retail Pharmacy,2024Q4,2024,104.21,141061,23288,4.7,88.4,64.3,21.0,2019
+Humira,AbbVie,Immunology,TNF Inhibitor,EU,Specialty Pharmacy,2021Q2,2021,49.98,62989,14592,21.8,9.7,75.5,24.1,2002
+Entresto,Novartis,Cardiovascular,ARNI,Rest of World,Specialty Pharmacy,2024Q2,2024,46.54,46697,11632,10.4,15.8,73.4,37.2,2015
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Specialty Pharmacy,2023Q2,2023,107.98,51758,14884,7.0,60.8,,39.8,2021
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,China,Retail Pharmacy,2022Q3,2022,52.49,25573,8512,10.7,7.8,78.9,14.6,2015
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,EU,Retail Pharmacy,2022Q3,2022,134.18,71340,29834,8.7,10.0,72.8,23.7,2013
+Revlimid,BMS,Oncology,Immunomodulator,Japan,Specialty Pharmacy,2020Q2,2020,39.41,9163,3616,12.8,7.2,81.1,26.8,2005
+Revlimid,BMS,Oncology,Immunomodulator,US,Retail Pharmacy,2022Q4,2022,95.39,37386,6832,15.2,,70.8,62.6,2005
+Humira,AbbVie,Immunology,TNF Inhibitor,US,Specialty Pharmacy,2021Q4,2021,76.53,102059,28684,30.6,10.5,91.4,34.6,2002
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,EU,Mail Order,2024Q4,2024,102.57,37686,7315,12.7,30.9,69.9,25.9,2013
+Opdivo,BMS,Oncology,PD-1 Inhibitor,EU,Specialty Pharmacy,2024Q2,2024,66.35,32686,7365,33.3,14.0,,11.5,2014
+Humira,AbbVie,Immunology,TNF Inhibitor,US,Hospital,2023Q1,2023,27.06,18865,5922,18.2,59.1,59.9,58.6,2002
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,EU,Mail Order,2020Q4,2020,46.02,50351,10323,5.6,17.5,77.8,12.9,2019
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,EU,Mail Order,2024Q1,2024,87.63,63666,24614,15.9,28.9,58.7,23.1,2013
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,EU,Retail Pharmacy,2021Q1,2021,104.47,33901,14884,9.5,17.3,89.4,18.1,2015
+Keytruda,Merck,Oncology,PD-1 Inhibitor,Japan,Specialty Pharmacy,2024Q4,2024,40.74,23258,9568,16.1,11.5,74.2,30.7,2014
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Retail Pharmacy,2020Q3,2020,174.81,83643,26937,28.5,17.5,65.4,57.3,2014
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,Japan,Hospital,2022Q3,2022,23.93,26153,9263,11.8,31.7,72.1,11.1,2017
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,Rest of World,Retail Pharmacy,2025Q4,2025,41.97,20733,6515,5.0,26.8,91.8,11.3,2015
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,EU,Specialty Pharmacy,2022Q4,2022,163.96,141250,35831,16.9,99.1,65.6,29.2,2017
+Keytruda,Merck,Oncology,PD-1 Inhibitor,US,Mail Order,2023Q4,2023,262.53,98193,21278,21.8,42.6,57.1,56.4,2014
+Revlimid,BMS,Oncology,Immunomodulator,EU,Hospital,2020Q1,2020,147.49,48627,15995,12.6,22.4,69.4,27.0,2005
+Humira,AbbVie,Immunology,TNF Inhibitor,EU,Specialty Pharmacy,2022Q3,2022,65.44,57860,21893,34.3,28.9,94.7,19.6,2002
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,US,Hospital,2022Q1,2022,145.85,120254,29080,16.1,26.0,70.5,33.6,2012
+Revlimid,BMS,Oncology,Immunomodulator,Japan,Retail Pharmacy,2020Q3,2020,28.05,8710,1712,15.4,6.8,88.9,19.1,2005
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,Japan,Hospital,2025Q3,2025,35.44,40395,9361,13.8,17.0,69.0,34.6,2017
+Keytruda,Merck,Oncology,PD-1 Inhibitor,Rest of World,Retail Pharmacy,2023Q3,2023,44.59,21484,9345,29.4,6.3,67.4,22.9,2014
+Revlimid,BMS,Oncology,Immunomodulator,EU,Retail Pharmacy,2021Q4,2021,76.43,25245,9455,14.5,31.3,63.9,38.0,2005
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Specialty Pharmacy,2023Q1,2023,253.27,98917,39174,23.2,47.6,60.2,61.8,2014
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,Rest of World,Specialty Pharmacy,2021Q1,2021,43.29,26852,8786,21.3,9.9,73.0,12.2,2012
+Revlimid,BMS,Oncology,Immunomodulator,US,Specialty Pharmacy,2024Q1,2024,98.73,45830,18735,12.1,16.5,82.4,58.4,2005
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,China,Retail Pharmacy,2021Q1,2021,68.9,25066,7270,10.9,37.1,50.0,28.9,2015
+Revlimid,BMS,Oncology,Immunomodulator,China,Retail Pharmacy,2021Q3,2021,32.56,15333,2980,16.9,87.1,93.1,34.1,2005
+Tagrisso,AstraZeneca,Oncology,EGFR Inhibitor,EU,Specialty Pharmacy,2021Q3,2021,97.82,33579,11417,13.2,16.2,98.0,25.0,2015
+Keytruda,Merck,Oncology,PD-1 Inhibitor,US,Hospital,2022Q3,2022,104.12,39266,15165,17.6,76.2,74.9,47.0,2014
+Revlimid,BMS,Oncology,Immunomodulator,US,Specialty Pharmacy,2024Q2,2024,66.27,35080,11431,10.4,23.0,93.2,52.1,2005
+Eliquis,BMS/Pfizer,Cardiovascular,Factor Xa Inhibitor,US,Hospital,2023Q1,2023,157.82,169848,55710,22.2,33.9,65.4,48.6,2012
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Hospital,2022Q2,2022,222.13,195640,60667,13.7,59.5,83.2,49.1,2019
+Dupixent,Sanofi/Regeneron,Immunology,IL-4/IL-13 Inhibitor,EU,Hospital,2021Q2,2021,52.25,31889,13789,3.4,40.2,63.0,29.1,2017
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,China,Mail Order,2025Q3,2025,44.13,40308,18061,9.3,28.0,68.8,25.9,2019
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Hospital,2024Q2,2024,165.28,99408,20542,9.9,31.0,66.1,40.4,2019
+Entresto,Novartis,Cardiovascular,ARNI,EU,Hospital,2022Q2,2022,140.7,103520,28316,17.2,11.5,69.7,32.5,2015
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Retail Pharmacy,2023Q3,2023,279.45,136468,41984,4.6,16.9,,65.0,2021
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,EU,Hospital,2020Q1,2020,6.52,2496,904,12.2,5.9,,13.4,2021
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,EU,Mail Order,2022Q1,2022,84.12,67520,29534,17.6,22.1,,10.2,2021
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Specialty Pharmacy,2024Q2,2024,172.11,99004,36846,7.8,23.9,,58.9,2021
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Specialty Pharmacy,2022Q2,2022,176.74,117264,50516,10.9,18.3,76.0,43.2,2019
+Opdivo,BMS,Oncology,PD-1 Inhibitor,US,Hospital,2021Q2,2021,184.3,101588,37981,15.3,13.1,80.4,34.8,2014
+Ozempic,Novo Nordisk,Metabolic,GLP-1 Agonist,Rest of World,Specialty Pharmacy,2025Q2,2025,91.46,75120,33802,15.8,39.3,78.8,28.0,2017
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,EU,Hospital,2021Q2,2021,61.14,88323,13928,7.7,28.3,81.4,31.5,2019
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,US,Hospital,2024Q3,2024,271.17,130908,24373,9.7,29.1,,43.4,2021
+Imbruvica,AbbVie/J&J,Oncology,BTK Inhibitor,EU,Hospital,2021Q2,2021,159.2,63017,12450,17.0,45.2,,21.0,2013
+Revlimid,BMS,Oncology,Immunomodulator,China,Mail Order,2020Q4,2020,24.28,8478,1785,10.5,21.3,81.4,38.5,2005
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,Rest of World,Specialty Pharmacy,2022Q1,2022,25.75,10606,3089,13.4,6.7,,21.2,2021
+Keytruda,Merck,Oncology,PD-1 Inhibitor,Japan,Specialty Pharmacy,2025Q2,2025,59.01,23120,7348,20.7,22.2,79.8,18.5,2014
+Keytruda,Merck,Oncology,PD-1 Inhibitor,Japan,Specialty Pharmacy,2020Q3,2020,50.97,19908,4291,25.5,90.8,76.1,18.1,2014
+Skyrizi,AbbVie,Immunology,IL-23 Inhibitor,US,Specialty Pharmacy,2023Q1,2023,189.96,137267,37945,16.7,31.5,89.0,41.4,2019
+Entresto,Novartis,Cardiovascular,ARNI,China,Mail Order,2025Q1,2025,63.92,45109,19482,3.1,51.6,70.6,35.6,2015
+Revlimid,BMS,Oncology,Immunomodulator,US,Retail Pharmacy,2022Q4,2022,120.04,64537,28870,7.0,5.1,58.7,64.8,2005
+Breyanzi,BMS,Oncology,CAR-T Cell Therapy,China,Hospital,2024Q1,2024,42.31,13119,5665,7.6,19.3,,21.4,2021
+Keytruda,Merck,Oncology,PD-1 Inhibitor,US,Specialty Pharmacy,2021Q2,2021,141.43,62176,18830,30.2,15.4,74.0,45.8,2014
